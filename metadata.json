@@ -1,0 +1,5 @@
+{
+  "name": "QA Automation Dashboard",
+  "description": "A dashboard for QA teams to track bug reports and feature requests. It integrates with Gemini for AI-powered status analysis and provides simulated notifications for Discord and Telegram.",
+  "requestFramePermissions": []
+}
